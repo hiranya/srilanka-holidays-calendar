@@ -13,7 +13,7 @@ This iCalendar/ICS version of the Sri Lanka Holidays Calendar is based on the ca
 
 ## How-To Use
 
-Download the .ics file for your year and import it into your calendar app. For 2022–2024, extract the ZIP first.
+Download the calendar for your year and import the `.ics` file into your calendar app.
 
 The 2025–2027 files follow the named holidays listed in the [Department of Government Printing desk calendars](https://documents.gov.lk/web/calendars). Event titles use `*` for public holidays, `†` for bank holidays and `‡` for mercantile holidays. Saturdays and Sundays are regular bank holidays. Check the Government Gazette for changes announced after publication.
 
